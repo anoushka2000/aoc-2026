@@ -74,39 +74,6 @@ def count_rotated_squares(grid):
 
 
 if __name__ == "__main__":
-    # grid = """
-    #         #####
-    #         #####
-    #         #####
-    #         #####
-    #         #####
-    #         """
-    # grid = """
-    #         #.#.#
-    #         .....
-    #         #.#.#
-    #         .....
-    #         #.#.#
-    #         """
-    # grid = """
-    #         #...#..
-    #         .......
-    #         ..#...#
-    #         .......
-    #         #...#..
-    #         .......
-    #         ..#...#
-    #        """
-    grid = """
-            #######
-            #######
-            #######
-            #######
-            #######
-            #######
-            #######
-            """
-    # print(count_rotated_squares(grid))
     with open("input.txt", "r", encoding="utf-8") as file:
         grid = file.read()
         print(count_rotated_squares(grid))
